@@ -1,1 +1,3 @@
-Welcome to the senior-project-icbm wiki!
+What we are doing this week.
+Going to do next week.
+Any blockers.
