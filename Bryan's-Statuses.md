@@ -8,4 +8,4 @@ Likely keep updating the database and tables to fit the requirements and needs o
 <h2>Any blockers?</h2><br>
 Procrastination, skill, API paywalls, MongoDB is confusing, waiting on the progression of the project. 
 
-## 09.17.2021
+<br>## 09.17.2021
