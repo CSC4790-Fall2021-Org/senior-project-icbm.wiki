@@ -1,5 +1,5 @@
 <h2>What you are doing this week?</h2><br>
-I designed <color = "blue">UML</color> and ERD versions for the database, connect MySQL to MYSQL Workbench, and established a connection to the database from my machine after populating the database with some test data.
+I designed <font color = "blue">UML</color> and ERD versions for the database, connect MySQL to MYSQL Workbench, and established a connection to the database from my machine after populating the database with some test data.
 
 <h2>What are you going to do next week?</h2><br>
 Likely keep updating the database and tables to fit the requirements and needs of the front end as we progress forward with input from the team.
