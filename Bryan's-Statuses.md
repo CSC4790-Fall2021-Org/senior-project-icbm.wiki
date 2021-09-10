@@ -1,5 +1,4 @@
 What you are doing this week.
-
 I designed UML and ERD versions for the database, connect MySQL to MYSQL Workbench, and established a connection to the database from my machine after populating the database with some test data.
 
 What are you going to do next week?
