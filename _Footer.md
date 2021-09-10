@@ -1,1 +1,1 @@
-<h3 center>Custom Footer</h3>
+<h3><center>Custom Footer</h3>
