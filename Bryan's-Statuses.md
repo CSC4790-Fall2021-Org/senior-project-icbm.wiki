@@ -1,3 +1,4 @@
+## 09.10.2021
 <h2>What you are doing this week?</h2><br>
 I designed UML and ERD versions for the database, connect MySQL to MYSQL Workbench, and established a connection to the database from my machine after populating the database with some test data.
 
@@ -6,3 +7,5 @@ Likely keep updating the database and tables to fit the requirements and needs o
 
 <h2>Any blockers?</h2><br>
 Procrastination, skill, API paywalls, MongoDB is confusing, waiting on the progression of the project. 
+
+## 09.17.2021
