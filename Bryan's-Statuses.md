@@ -10,3 +10,14 @@ Procrastination, skill, API paywalls, MongoDB is confusing, waiting on the progr
 
 <br></br>
 ## 09.17.2021
+<h2>What you are doing this week?</h2><br>
+Connecting the database to live servers for global connection ability.
+
+<h2>What are you going to do next week?</h2><br>
+Build the stored procs for the database.
+
+<h2>Any blockers?</h2><br>
+Research into operating the database using MySQL. I played new world entirely too long and fell behind.
+
+<br></br>
+## 09.24.2021
