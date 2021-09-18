@@ -1,5 +1,5 @@
 # 09.17.2021
-What I accomplished this week: Did more work using API calls and research to better understand the financial terms used in API parameters. We also established a better path moving forward. At Catalina's guidance, we will now be specifically focusing on ETFs rather than the stock market at large, which clears up some concerns about what specific information I need to bring down from the API.
+What I accomplished this week: Did more work using API calls and research to better understand the financial terms used in API parameters. We also established a clearer direction for the whole project moving forward. At Catalina's guidance, we will now be specifically focusing on specific ETFs rather than the stock market at large, which clears up some concerns about what specific information I need to bring down from the API.
 
 What I'm aiming to do next week: Integrate user input into URL queries to make live calls to the API, then prep a demo for Thursday's class.
 
