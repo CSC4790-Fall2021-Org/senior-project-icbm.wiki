@@ -21,3 +21,15 @@ Research into operating the database using MySQL. I played new world entirely to
 
 <br></br>
 ## 09.24.2021
+<h2>What you are doing this week?</h2><br>
+Attempting to use node.js to make the front end talk to the back end.
+
+<h2>What are you going to do next week?</h2><br>
+Assuming the database finally talks to the front end, I'm going to finish designing the questions page where I populate a text field with my Select * Questions Query.
+
+<h2>Any blockers?</h2><br>
+My knowledge of javascript and node.js is limited. I think there are JSON packages and some other functionalities that I'm missing. I was able to clear most of the yellow squiggly lines (warnings) that prevented functions from being recognized by the IDE.
+
+
+<br></br>
+## 10.01.2021
