@@ -18,7 +18,9 @@ Blockers: I have no idea how we're going to connect the backend to the front end
 
 ## 9.24.2021
 What I accomplished this week: I started building the algorithm that scores users and determines which category they fall under based on their input. I finalized two out of the four modules needed (time horizon and Investment Objective) and created the unit test for one of the modules. 
+
 What I'm aiming to do next week: Build the other two modules (ESG and Risk Attitude), and the remaining three unit tests. 
+
 Blockers: None for this week.
 
 ## 10.01.2021
