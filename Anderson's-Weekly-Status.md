@@ -1,3 +1,11 @@
+# 09.24.2021
+NOTE: I'm aware this is submitted late, but I'm reporting anyway to keep track of progress. 
+What I accomplished this week: Complete API call, formatting data and selecting specific fields to report for each investment option. Created multiple HTML pages that will become the front-end framework for the website. They are not yet linked together and require improved CSS. 
+
+What I'm aiming to do next week: Properly connect javascript API call/formatting file to html front end. Begin applying cleaner style sheets to html and draw up a diagram for how the front end should look.
+
+Blockers: Struggled to exchange data between files and connect the back-end database to the front-end and API call. This presented some challenges when preparing for this week's demo. Also realized the API is not reporting current data and the URL must specify today's date to get current data. Should be a minor change. 
+ 
 # 09.17.2021
 What I accomplished this week: Did more work using API calls and research to better understand the financial terms used in API parameters. We also established a clearer direction for the whole project moving forward. At Catalina's guidance, we will now be specifically focusing on specific ETFs rather than the stock market at large, which clears up some concerns about what specific information I need to bring down from the API.
 
