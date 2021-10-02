@@ -24,6 +24,11 @@ What I'm aiming to do next week: Build the other two modules (ESG and Risk Attit
 Blockers: None for this week.
 
 ## 10.01.2021
+What I accomplished this week: I finished ESG and Risk Attitude module, but I still have one unit test left to complete. 
+What I'm aiming to do next week: Finish the last unit test. I also need to review and update the original Exchange-Traded Funds (ETF) list that I compiled, and split it into Value/Growth securities. If I have time after that, I need to start building the logic that determines which ETFs to show based on all the categories that I built in the last couple of weeks.
+Blockers: Not enough hours in the day/week
+
+## 10.08.2021
 What I accomplished this week: 
 What I'm aiming to do next week: 
 Blockers: 
