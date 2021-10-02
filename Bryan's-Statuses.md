@@ -33,3 +33,11 @@ My knowledge of javascript and node.js is limited. I think there are JSON packag
 
 <br></br>
 ## 10.01.2021
+<h2>What you are doing this week?</h2><br>
+Connecting RESTAPI with nod.js.
+
+<h2>What are you going to do next week?</h2><br>
+Build front end.
+
+<h2>Any blockers?</h2><br>
+Took me a while to figure out that I was missing middleware for the backend to frontend connection.
