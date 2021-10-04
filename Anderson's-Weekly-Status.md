@@ -1,3 +1,11 @@
+# 10.1.2021
+Late again... I set a reminder to make sure I don't forget in the future.
+What I accomplished this week: Front end is about 60% complete. I used Bootstrap to give me a little boost with the css, but I'm making it look sharp, with a collapsible sidebar to navigate the webpage. Still have to type up some text for a couple of the pages, but otherwise everything is strung together nicely. 
+
+What I'm aiming to do next week: Connect our back-end functionalities to the webpage and add finishing touches to the css.
+
+Blockers: Just painfully busy, but I'm breaking everything into bite sized pieces so I can accomplish a small task for the project every time I get a spare couple minutes between classes and other responsibilities. Midterms are certainly making this extra challenging. 
+
 # 09.24.2021
 NOTE: I'm aware this is submitted late, but I'm reporting anyway to keep track of progress. 
 What I accomplished this week: Complete API call, formatting data and selecting specific fields to report for each investment option. Created multiple HTML pages that will become the front-end framework for the website. They are not yet linked together and require improved CSS. 
