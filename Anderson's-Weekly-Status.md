@@ -1,3 +1,10 @@
+# 10.8.2021
+What I accomplished this week: Front end is nearly done. Need to continue adding text to the webpage and properly format the logo on the homepage with css. 
+
+What I'm aiming to do over the next two weeks: Connect database to front end. 
+
+Blockers: Midterms. Procrastination. Nothing too crazy, but I anticipate connecting the database to be a significant challenge, as I've never done anything like this before and need to spend some time researching before I start.
+
 # 10.1.2021
 Late again... I set a reminder to make sure I don't forget in the future.
 What I accomplished this week: Front end is about 60% complete. I used Bootstrap to give me a little boost with the css, but I'm making it look sharp, with a collapsible sidebar to navigate the webpage. Still have to type up some text for a couple of the pages, but otherwise everything is strung together nicely. 
