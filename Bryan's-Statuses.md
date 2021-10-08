@@ -1,23 +1,24 @@
-## 09.10.2021
+<br></br>
+## 10.08.2021
 <h2>What you are doing this week?</h2><br>
-I designed UML and ERD versions for the database, connect MySQL to MYSQL Workbench and established a connection to the database from my machine after populating the database with some test data.
+I finally finally finally figured out how to build an API using MongoDB's realm feature. I have an API key for remote connection, have connected via IntelliJ/from a local machine, have populated the database with sample data, and did post queries to pull everything through Postman and Intellij.
 
 <h2>What are you going to do next week?</h2><br>
-Likely keep updating the database and tables to fit the requirements and needs of the front end as we progress forward with input from the team. Build stored procs to meet the needs of the team.
+Connect front end to back end.
 
 <h2>Any blockers?</h2><br>
-Procrastination, skill, API paywalls, MongoDB is confusing, waiting on the progression of the project. 
+Normal procrastination, feeling defeated for a while jumping back and forth trying to figure out what I was doing, midterms, understanding how to implement stacks (even if only a partial side to it). Overall, I would say that self-taught programmers have it rough, man.
 
 <br></br>
-## 09.17.2021
+## 10.01.2021
 <h2>What you are doing this week?</h2><br>
-Connecting the database to live servers for global connection ability.
+Connecting RESTAPI with nod.js.
 
 <h2>What are you going to do next week?</h2><br>
-Build the stored procs for the database.
+Build front end.
 
 <h2>Any blockers?</h2><br>
-Research into operating the database using MySQL. I played new world entirely too long and fell behind.
+Took me a while to figure out that I was missing middleware for the backend to frontend connection.
 
 <br></br>
 ## 09.24.2021
@@ -32,12 +33,23 @@ My knowledge of javascript and node.js is limited. I think there are JSON packag
 
 
 <br></br>
-## 10.01.2021
+## 09.17.2021
 <h2>What you are doing this week?</h2><br>
-Connecting RESTAPI with nod.js.
+Connecting the database to live servers for global connection ability.
 
 <h2>What are you going to do next week?</h2><br>
-Build front end.
+Build the stored procs for the database.
 
 <h2>Any blockers?</h2><br>
-Took me a while to figure out that I was missing middleware for the backend to frontend connection.
+Research into operating the database using MySQL. I played new world entirely too long and fell behind.
+
+
+## 09.10.2021
+<h2>What you are doing this week?</h2><br>
+I designed UML and ERD versions for the database, connect MySQL to MYSQL Workbench, and established a connection to the database from my machine after populating the database with some test data.
+
+<h2>What are you going to do next week?</h2><br>
+Likely keep updating the database and tables to fit the requirements and needs of the front end as we progress forward with input from the team. Build stored procs to meet the needs of the team.
+
+<h2>Any blockers?</h2><br>
+Procrastination, skill, API paywalls, MongoDB is confusing, waiting on the progression of the project. 
