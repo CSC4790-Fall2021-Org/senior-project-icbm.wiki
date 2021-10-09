@@ -25,10 +25,14 @@ Blockers: None for this week.
 
 ## 10.01.2021
 What I accomplished this week: I finished ESG and Risk Attitude module, but I still have one unit test left to complete. 
+
 What I'm aiming to do next week: Finish the last unit test. I also need to review and update the original Exchange-Traded Funds (ETF) list that I compiled, and split it into Value/Growth securities. If I have time after that, I need to start building the logic that determines which ETFs to show based on all the categories that I built in the last couple of weeks.
+
 Blockers: Not enough hours in the day/week
 
 ## 10.08.2021
-What I accomplished this week: 
-What I'm aiming to do next week: 
-Blockers: 
+What I accomplished this week: All unit tests are done. I started building the module that determines which investment mix to show, but didn't get too far - I spent way too much time learning Flask, and I am not sure I learned what I needed. I did, however, learned how to deploy an app on Google Cloud, instead of AWS. 
+
+What I'm aiming to do next week: Figure out how to get capture users' input to start processing the data on the backend.
+
+Blockers: Need to learn more Flask, maybe a little HTML as well 
