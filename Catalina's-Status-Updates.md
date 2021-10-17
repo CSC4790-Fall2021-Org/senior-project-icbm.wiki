@@ -36,3 +36,12 @@ What I accomplished this week: All unit tests are done. I started building the m
 What I'm aiming to do next week: Figure out how to get capture users' input to start processing the data on the backend.
 
 Blockers: Need to learn more Flask, maybe a little HTML as well 
+
+## 10.17.2021 (Optional Post)
+
+What I accomplished this week: A TON - this was probably one of the most productive weeks thus far. I finally figured out enough Flask to build a page for each question in the questionnaire, a route for each page, how to get the user's input from the site and passed it to the appropriate function for processing. I also created the 2 remaining functions: one that takes into consideration the time horizon answer and the risk profile answer in order to determine with asset mix to show (Conservative, Balanced, Aggressive). The second function looks at the ESG result and the investment objective, to determine which ETF list to show from the DB. I also refined the ETF list and added 4 more categories (Value and Growth) to be able to display results that better match the user's preferences. In addition, I googled enough HTML and CSS to make the UI somehow appealing instead of rendering unformatted HTML, which I am quite proud of. Also, I implemented a pie chart using Google Charts that displays the asset mix, and IMO, looks pretty cool. 
+
+What I'm aiming to do next week: How to deploy the app to the cloud (AWS? GCP? Time will tell...) 
+
+
+Blockers: Better communication amongst the time. We can use checking in with each other more often to avoid waste and duplication of efforts. Also, I'm starting a Fast Forward class this week, so I'll have less time to dedicate to this project ( :( ) 
