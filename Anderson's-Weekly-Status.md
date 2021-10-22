@@ -3,9 +3,12 @@ What I accomplished this week: I probably should have done a status report last 
 --Created survey HTML front-end for survey questions for ESG, Risk Assessment, and Investment Objective.
 --Wrote entire HTML front end including a homepage, faq, stock/ETF lookup, etc that we are not currently using due to some plan changes and communication issues... hopefully we will be able to include this later.
 --Found a new API for stock data (Yahoo Finance) because our old one no longer fits the scope of the project.
- 
 
-What I'm aiming to do next week: 
+What I'm aiming to do next week: Get new API working. Biggest challenge will be sending survey results to database, then getting ETFs returned for the suggested mix, then sending the returned ETF tickers to the API to make calls and get live data. This make take more than just this week, but I'm optimistic.
+
+Blockers: Realizing after we completed the survey that the API calls need to be done fifteen at a time for each investment mix was a setback, because our free subscription API couldn't handle the load. Better to find this now than later. Also, we decided to meet more frequently to make sure that we're all aware of exactly what the plan is for each week, since we all wound following different tracks and doing work that might not be useful for the final product. All the same, even if parts of my original front-end aren't used, it was a valuable learning experience. 
+
+In addition, we're quickly realizing that the repo needs to be kept organized as we add more code. There's been a few minor confusions as to where certain parts of the project are located and some issues where team members were unknowingly editing outdated code. All in all these are really valuable lessons that definitely apply to working in industry. 
 
 # 10.8.2021
 What I accomplished this week: Front end is nearly done. Need to continue adding text to the webpage and properly format the logo on the homepage with css. 
