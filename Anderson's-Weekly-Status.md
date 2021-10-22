@@ -1,3 +1,12 @@
+# 10.22.2021
+What I accomplished this week: I probably should have done a status report last week because a significant amount of the following was done over break:
+--Created survey HTML front-end for survey questions for ESG, Risk Assessment, and Investment Objective.
+--Wrote entire HTML front end including a homepage, faq, stock/ETF lookup, etc that we are not currently using due to some plan changes and communication issues... hopefully we will be able to include this later.
+--Found a new API for stock data (Yahoo Finance) because our old one no longer fits the scope of the project.
+ 
+
+What I'm aiming to do next week: 
+
 # 10.8.2021
 What I accomplished this week: Front end is nearly done. Need to continue adding text to the webpage and properly format the logo on the homepage with css. 
 
