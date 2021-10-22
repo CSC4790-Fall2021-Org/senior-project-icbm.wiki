@@ -44,4 +44,13 @@ What I accomplished this week: A TON - this was probably one of the most product
 What I'm aiming to do next week: How to deploy the app to the cloud (AWS? GCP? Time will tell...) 
 
 
-Blockers: Better communication amongst the time. We can use checking in with each other more often to avoid waste and duplication of efforts. Also, I'm starting a Fast Forward class this week, so I'll have less time to dedicate to this project ( :( ) 
+Blockers: Better communication amongst the team. We can use checking in with each other more often to avoid waste and duplication of efforts. Also, I'm starting a Fast Forward class this week, so I'll have less time to dedicate to this project ( :( ) 
+
+## 10.22.2021
+What I accomplished this week: Not a lot. I started a Fast Forward class on Tuesday, and it's taking a lot of my time. Plus, after putting together the app and making sure it worked, I figured I'd take a couple of days off, primarily as we figure out what the next steps are, and how to feed data from the DB to the stock-pricing API
+What I am aiming to do next week: Try to deploy the app to the cloud (for real this time) 
+Blockers: Not enough hours in the day 
+
+What I accomplished this week: 
+What I am aiming to do next week: 
+Blockers: 
