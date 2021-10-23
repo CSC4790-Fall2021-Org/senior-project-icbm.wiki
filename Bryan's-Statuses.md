@@ -1,4 +1,16 @@
 <br></br>
+## 10.22.2021
+<h2>What you are doing this week?</h2><br>
+Sprint review touch ups.
+
+<h2>What are you going to do next week?</h2><br>
+API, more GUI, team discussion Sat.
+
+<h2>Any blockers?</h2><br>
+Knowledge.
+
+
+<br></br>
 ## 10.08.2021
 <h2>What you are doing this week?</h2><br>
 I finally finally finally figured out how to build an API using MongoDB's realm feature. I have an API key for remote connection, have connected via IntelliJ/from a local machine, have populated the database with sample data, and did post queries to pull everything through Postman and Intellij.
