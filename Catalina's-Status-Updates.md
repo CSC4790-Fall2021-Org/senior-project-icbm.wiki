@@ -51,6 +51,11 @@ What I accomplished this week: Not a lot. I started a Fast Forward class on Tues
 What I am aiming to do next week: Try to deploy the app to the cloud (for real this time) 
 Blockers: Not enough hours in the day 
 
+## 10.29.2021
+What I accomplished this week: Started playing with/learning AWS Beanstalk to deploy the app 
+What I am aiming to do next week: Deploy the app and provide support to the team if needed
+Blockers: Again, not enough time
+
 What I accomplished this week: 
 What I am aiming to do next week: 
 Blockers: 
