@@ -1,3 +1,11 @@
+# 10.29.2021
+What I accomplished this week:
+Determined how to use python/flask for API calls, which is new to me. Figured out how to bring information from the database into my code as a string value, which can then be used for an API call. 
+
+What I'm aiming to do next week: Actually make the API call work (I haven't pushed working code yet, which is something of a failure on my part as it was the goal for this week). I plan to do this by the end of the weekend so I can move forward with the project. Next big thing will be formatting output as it should appear on the front-end.
+
+Blockers: Busy week and all, but the truth is that I didn't devote as much time to the project as I should have. I've been dealing with an unexpected issue in my personal life since last weekend that I need to push past and not allow to influence my professional life. That's a work in progress. No excuses. 
+
 # 10.22.2021
 What I accomplished this week: I probably should have done a status report last week because a significant amount of the following was done over break:
 --Created survey HTML front-end for survey questions for ESG, Risk Assessment, and Investment Objective.
