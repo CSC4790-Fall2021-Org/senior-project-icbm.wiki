@@ -1,4 +1,15 @@
 <br></br>
+## 10.29.2021
+<h2>What you are doing this week?</h2><br>
+Messing with mongo realm to write api web hooks.
+
+<h2>What are you going to do next week?</h2><br>
+Finish the api integration into our results page.
+
+<h2>Any blockers?</h2><br>
+Working with api's, documentation to read through, normal procrastination, and other school projects/Homeworks in the mix.
+
+<br></br>
 ## 10.22.2021
 <h2>What you are doing this week?</h2><br>
 Sprint review touch ups.
