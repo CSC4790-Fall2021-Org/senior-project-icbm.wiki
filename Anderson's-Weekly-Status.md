@@ -1,3 +1,11 @@
+#11.5.2021
+What I accomplished this week:
+API call seems to be working, but I don't have the output formatted quite yet. Should be able to figure that out by the weekend. Did plenty of research about implementing Bootstrap in a Flask environment, which I'm excited to implement next week.
+
+What I'm aiming to do next week: format API output and apply bootstrap to front end.
+
+Blockers: Busy week. Still getting past some personal issues. Didn't impair my work too badly.
+
 # 10.29.2021
 What I accomplished this week:
 Determined how to use python/flask for API calls, which is new to me. Figured out how to bring information from the database into my code as a string value, which can then be used for an API call. 
