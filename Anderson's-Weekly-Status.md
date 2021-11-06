@@ -1,4 +1,4 @@
-#11.5.2021
+# 11.5.2021
 What I accomplished this week:
 API call seems to be working, but I don't have the output formatted quite yet. Should be able to figure that out by the weekend. Did plenty of research about implementing Bootstrap in a Flask environment, which I'm excited to implement next week.
 
