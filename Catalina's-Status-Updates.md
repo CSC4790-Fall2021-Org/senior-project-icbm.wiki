@@ -56,6 +56,8 @@ What I accomplished this week: Started playing with/learning AWS Beanstalk to de
 What I am aiming to do next week: Deploy the app and provide support to the team if needed
 Blockers: Again, not enough time
 
-What I accomplished this week: 
-What I am aiming to do next week: 
-Blockers: 
+
+## 11.05.2021
+What I accomplished this week: deployed app on Google Cloud ( https://icbm-test-two.ue.r.appspot.com/ )
+What I am aiming to do next week: There are a few bugs that I need to take care of, plus, the frontend needs some major rework, since I built it using plain CSS and html. Nick is looking into building it using bootstrap, which I haven't used before. I'd like to spend time learning it as well, and potentially partnering with him to revamp the frontend, and make the layout responsive. 
+Blockers: Midterms (Fast forward class)
