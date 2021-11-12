@@ -1,3 +1,11 @@
+#11.12.2021
+What I accomplished this week:
+Ran into some unexpected issues with the new API. It took longer to iron out than expected and I still don't have it working well. Regarding bootstrap, I imported all the code, but it doesnt look nearly as good in flask as it did in javascript. Still needs some fine-tuning to make it presentable. I also made another HTML page for the front end that includes an "about" section that explains the webpage & algorithm.
+
+What I'm aiming to do next week: Make all the things that didn't work well this week actually work (mainly the API).
+
+Blockers: Very busy week in my other classes/job. I also have relatively little experience with flask and python, so there's a steep learning curve and a lot I have to teach myself along the way.
+
 # 11.5.2021
 What I accomplished this week:
 API call seems to be working, but I don't have the output formatted quite yet. Should be able to figure that out by the weekend. Did plenty of research about implementing Bootstrap in a Flask environment, which I'm excited to implement next week.
