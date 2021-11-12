@@ -1,4 +1,4 @@
-#11.12.2021
+# 11.12.2021
 What I accomplished this week:
 Ran into some unexpected issues with the new API. It took longer to iron out than expected and I still don't have it working well. Regarding bootstrap, I imported all the code, but it doesnt look nearly as good in flask as it did in javascript. Still needs some fine-tuning to make it presentable. I also made another HTML page for the front end that includes an "about" section that explains the webpage & algorithm.
 
