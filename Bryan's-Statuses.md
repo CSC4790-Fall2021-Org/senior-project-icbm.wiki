@@ -1,4 +1,15 @@
 <br></br>
+## 11.12.2021
+<h2>What you are doing this week?</h2><br>
+Didn't really do much other than making the navbar work and very minor touch-ups to the about page format.
+
+<h2>What are you going to do next week?</h2><br>
+My plan is to make a splash screen type of welcome that transitions to the acknowledgment page. Once done there, I'm gonna add a footer, and clean up the GUI as much as possible.
+
+<h2>Any blockers?</h2><br>
+I can totally blame my own complacency in the progress of the project, upload failure/download failure.
+
+<br></br>
 ## 10.29.2021
 <h2>What you are doing this week?</h2><br>
 Messing with mongo realm to write api web hooks.
