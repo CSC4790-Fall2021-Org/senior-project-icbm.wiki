@@ -66,3 +66,4 @@ Blockers: Midterms (Fast forward class)
 What I accomplished this week: Figured out how to pass the names of the ETFs to the results page.
 What I am aiming to do next week: Help Nick with the stock pricing API calls.
 Blockers: Waiting for him to share his progress. 
+(11.13.2021 Update: I missed him sharing his progress. No blockers, then)
