@@ -61,3 +61,8 @@ Blockers: Again, not enough time
 What I accomplished this week: deployed app on Google Cloud ( https://icbm-test-two.ue.r.appspot.com/ )
 What I am aiming to do next week: There are a few bugs that I need to take care of, plus, the frontend needs some major rework, since I built it using plain CSS and html. Nick is looking into building it using bootstrap, which I haven't used before. I'd like to spend time learning it as well, and potentially partnering with him to revamp the frontend, and make the layout responsive. 
 Blockers: Midterms (Fast forward class)
+
+## 11.12.2021
+What I accomplished this week: Figured out how to pass the names of the ETFs to the results page.
+What I am aiming to do next week: Help Nick with the stock pricing API calls.
+Blockers: Waiting for him to share his progress. 
