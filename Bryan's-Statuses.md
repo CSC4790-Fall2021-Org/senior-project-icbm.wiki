@@ -1,4 +1,15 @@
 <br></br>
+## 11.19.2021
+<h2>What you are doing this week?</h2><br>
+Splash screen, footer, navbar, edited DB symbol, reduced ETFs to 2 per cat, poster design.
+
+<h2>What are you going to do next week?</h2><br>
+Team discussion on Sunday.
+
+<h2>Any blockers?</h2><br>
+A lot of homework big projects are due this week and into the weekend. Thankfully, that basically ends like 3 classes worth of content leaving senior projects and the internship left to focus on for the remainder of the semester.
+
+<br></br>
 ## 11.12.2021
 <h2>What you are doing this week?</h2><br>
 Didn't really do much other than making the navbar work and very minor touch-ups to the about page format.
