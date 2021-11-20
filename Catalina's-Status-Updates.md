@@ -67,3 +67,9 @@ What I accomplished this week: Figured out how to pass the names of the ETFs to 
 What I am aiming to do next week: Help Nick with the stock pricing API calls.
 Blockers: Waiting for him to share his progress. 
 (11.13.2021 Update: I missed him sharing his progress. No blockers, then)
+
+
+## 11.19.21
+What I accomplished: Implemented a new API, and I'm able to make batch calls passing the results from the questionnaire. 
+What I am aiming to do next week: Figure out how to iterate through the json results, and display the information on a table 
+Blockers: Not super familiar with how to selectively display some results while leaving others out when using a for loop
