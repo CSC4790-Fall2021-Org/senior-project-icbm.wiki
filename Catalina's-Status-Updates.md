@@ -73,3 +73,9 @@ Blockers: Waiting for him to share his progress.
 What I accomplished: Implemented a new API, and I'm able to make batch calls passing the results from the questionnaire. 
 What I am aiming to do next week: Figure out how to iterate through the json results, and display the information on a table 
 Blockers: Not super familiar with how to selectively display some results while leaving others out when using a for loop
+
+## 11.26.21
+
+What I accomplished: Created poster, re-designed frontend
+What I am aiming to do next week: Get ready for the presentation
+Blockers: None
