@@ -79,3 +79,8 @@ Blockers: Not super familiar with how to selectively display some results while 
 What I accomplished: Created poster, re-designed frontend
 What I am aiming to do next week: Get ready for the presentation
 Blockers: None
+
+# 12.04.21
+What I accomplished: Finally figure out how to display exactly the data that I wanted from the API on the results page! 
+What I am aiming to do next: I'll continue to work on the app even though the semester is over. I'd like to learn about automated testing, move the DB to a SQL DB, learn a frontend framework (Angular or React) and add more functionality to the app. 
+Blockers: None - the sky is the limit
